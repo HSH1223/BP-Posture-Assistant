@@ -1,0 +1,48 @@
+{
+  "feet_reference": {
+    "version": 1,
+    "camera": {
+      "camera_index": 1,
+      "camera_backend": 1400,
+      "capture_size": [
+        1280,
+        720
+      ],
+      "analysis_size": [
+        640,
+        360
+      ]
+    },
+    "kind": "FLOOR",
+    "points": [
+      [
+        0.4,
+        0.9333333333333333
+      ],
+      [
+        0.6229166666666667,
+        0.9333333333333333
+      ]
+    ]
+  },
+  "cuff_reference": {
+    "version": 1,
+    "source": "MANUAL_CLICK",
+    "camera": {
+      "camera_index": 1,
+      "camera_backend": 1400,
+      "capture_size": [
+        1280,
+        720
+      ],
+      "analysis_size": [
+        640,
+        360
+      ]
+    },
+    "point": [
+      0.353125,
+      0.3333333333333333
+    ]
+  }
+}
