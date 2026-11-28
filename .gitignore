@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BP Posture Assistant
+data/*
+!data/.gitkeep
+
+*.db
+*.db-*
+*.sqlite*
+*.sqlite3*
